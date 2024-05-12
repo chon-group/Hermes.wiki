@@ -1,0 +1,6 @@
+MAS andoria {
+ agents:
+  kirk agentArchClass jason.Hermes;
+
+ aslSourcePath: "src/agt";
+}

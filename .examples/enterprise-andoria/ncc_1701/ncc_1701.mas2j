@@ -1,0 +1,6 @@
+MAS ncc_1701 {
+ agents:
+  uhura agentArchClass jason.Hermes;
+
+ aslSourcePath: "src/agt";
+}
