@@ -17,5 +17,5 @@ gateway("skynet.chon.group",5500).
 	.print("Entreprise listen ",X);
 	.hermes.sendOut(X,tell,acknowledgement(ACK)).
 
-+Hermes::contextNetConfiguration(Net,Server,Port,ID,Status,Other): Status="true" <-
++hermes::contextNetConfiguration(Net,Server,Port,ID,Status,Other): Status="true" <-
 	.print("Successfuly connected at: ",Net).

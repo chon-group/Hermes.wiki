@@ -27,5 +27,5 @@ gateway("skynet.chon.group",5500).
 	.drop_desire(testComm);
 	.print("IoT Gateway is working!").
 
-+Hermes::contextNetConfiguration(Net,Server,Port,ID,Status,Other): Status="true" <-
++hermes::contextNetConfiguration(Net,Server,Port,ID,Status,Other): Status="true" <-
 	.print("Successfuly connected at: ",Net).

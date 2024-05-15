@@ -1,4 +1,4 @@
-## Tutorial to using the Hermes BDI-agent Architecture in a JaCaMo-CLI project 
+## Tutorial: How to import the Hermes BDI-agent Architecture in a JaCaMo-CLI project 
 
 [How to install the JaCaMo-CLI ?](https://github.com/chon-group/dpkg-jacamo)
 

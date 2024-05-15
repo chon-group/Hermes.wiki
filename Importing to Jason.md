@@ -1,4 +1,4 @@
-## Tutorial to using the Hermes BDI-agent Architecture in a Jason-CLI project 
+## Tutorial: How to import the Hermes BDI-agent Architecture in a Jason-CLI project 
 
 [How to install the Jason-CLI ?](https://jason-lang.github.io/jason/jason-cli/readme.html)
 
