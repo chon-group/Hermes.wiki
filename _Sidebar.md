@@ -1,5 +1,5 @@
 - [HOME](Home)
     - Importing
-        - [to Jason ](ImportingToJasonProject)
-        - [to JaCaMo ](Importing-To-JaCaMo)
+        - [to Jason ](Importing-to-Jason)
+        - [to JaCaMo ](Importing-to-JaCaMo)
     - [Example](TwoMASwithJason)
