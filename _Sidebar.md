@@ -2,4 +2,6 @@
     - Importing
         - [to Jason ](Importing-to-Jason)
         - [to JaCaMo ](Importing-to-JaCaMo)
-    - [Example](TwoMASwithJason)
+    - Examples
+        - Communication
+            - [with Jason](Enterprise-Andoria-example-with-Jason)
