@@ -1,0 +1,8 @@
+mas ncc_1701 {
+
+    agent uhura {
+      ag-arch: jason.Hermes 
+    }
+
+    uses package: hermes "com.github.chon-group:Hermes:+"
+}

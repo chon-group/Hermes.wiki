@@ -1,0 +1,8 @@
+mas andoria {
+
+    agent kirk {
+      ag-arch: jason.Hermes 
+    }
+
+    uses package: hermes "com.github.chon-group:Hermes:+"
+}
