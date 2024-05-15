@@ -1,20 +1,19 @@
-Welcome to the Hermes wiki!
-
-## How to use?
-### 1. An example in AgentSpeak(L), using JaCaMo-CLI. 
+## Tutorial to using the Hermes BDI-agent Architecture in a JaCaMo-CLI project 
 
 [How to install the JaCaMo-CLI ?](https://github.com/chon-group/dpkg-jacamo)
 
-#### i) In a terminal command, create a Multiagent System Project, using the command below:
+#### Importing the Hermes:
+1) In a terminal command, create a Multiagent System Project, using the command below:
 ```
 jacamo app create multiAgentSystem
 ```
 
-#### ii) Including the maven dependencies repository:
+2) Including the maven dependencies repository:
 ```
 sed -i '/repositories {/ a    maven { url "https://bitbucket.org/endler/contextnet-dependencies/raw/master/" }' multiAgentSystem/build.gradle
 ```
-#### iii) Change the file __multiAgentSystem/multiAgentSystem.jcm__, including the content below: 
+
+3) Change the file __multiAgentSystem/multiAgentSystem.jcm__, including the content below: 
 ```
 mas multiAgentSystem {
 
@@ -22,11 +21,11 @@ mas multiAgentSystem {
       ag-arch: jason.Hermes 
     }
 
-    uses package: hermes "com.github.chon-group:Hermes:0.9.6"
+    uses package: hermes "com.github.chon-group:Hermes:+"
 }
 ```
 
-#### iv) Change the file __multiAgentSystem/src/agt/sample_agent.asl__, including the content below.
+4) Change the file __multiAgentSystem/src/agt/sample_agent.asl__, including the content below:
 
 
 ```
@@ -41,15 +40,15 @@ myUUID("b91ea9e3-56e7-4547-b78d-3ba89cd9f949").
 
 /* Plans */
 +!start: iotGateway(Server,Port) & myUUID(ID) <- 
-    .hermes.configureContextNetConnection("skyNET", Server, Port, ID);
-	.hermes.connect("skyNET").
+  .hermes.configureContextNetConnection("skyNET", Server, Port, ID);
+  .hermes.connect("skyNET").
 ```
 
-#### v) Execute the Multiagent System
+5) Execute the Multiagent System
 ```
 jacamo multiAgentSystem/multiAgentSystem.jcm
 ```
-#### vi) If all is correct, the expected output is the follow.
+#### The expected output:
 
-![](.imgs/example_02.png)
+![](.imgs/jacamoImporting.png)
 

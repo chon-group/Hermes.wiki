@@ -1,0 +1,6 @@
+MAS multiAgentSystem {
+    agents:
+        alice agentArchClass jason.Hermes;
+
+    aslSourcePath: "src/agt";
+}
